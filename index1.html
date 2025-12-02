@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanMotion Gym - Fitness Club</title>
+    <style>
+        /* --- GENERAL STYLES --- */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #80a6f789;
+            color: #065389;
+        }
+
+        /* --- HEADER & NAVIGATION --- */
+        header {
+            background-color: #065389;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #5e92f3;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        nav a:hover {
+            background-color: #ea0661; /* Orange accent color */
+        }
+
+        /* --- SECTIONS COMMON STYLE --- */
+        .container {
+            width: 80%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            border-bottom: 2px solid #e60e56;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /* --- HERO SECTION (Banner) --- */
+        .hero {
+            background-color: #ddd; /* Placeholder for an image */
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin: 0;
+        }
+
+        /* --- CLASS SCHEDULE (Table) --- */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: white;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #e60e56;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        /* --- TRAINERS & MEMBERSHIP (Cards) --- */
+        .card-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap; /* Allows items to wrap on small screens */
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 250px;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+            background-color: #ccc; /* Fallback color if image is missing */
+        }
+
+        /* --- BLOG SECTION --- */
+        .blog-post {
+            background: white;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-left: 5px solid #ff226f;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: #065389;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>PowerFit Gym</h1>
+        <p>Your Journey to Fitness Starts Here</p>
+    </header>
+
+    <nav>
+        <a href="#schedule">Schedule</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#membership">Membership</a>
+        <a href="#blog">Blog</a>
+    </nav>
+
+    <div class="hero">
+        <div>
+            <h1>Train Hard. Live Healthy.</h1>
+            <p>Join the best fitness community in town.</p>
+        </div>
+    </div>
+
+    <div class="container" id="schedule">
+        <center><h2>Class Schedule</h2></center>
+        <table>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Monday</th>
+                    <th>Wednesday</th>
+                    <th>Friday</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>06:00 AM</td>
+                    <td>Yoga</td>
+                    <td>Cardio</td>
+                    <td>Yoga</td>
+                </tr>
+                <tr>
+                    <td>08:00 AM</td>
+                    <td>CrossFit</td>
+                    <td>Weightlifting</td>
+                    <td>CrossFit</td>
+                </tr>
+                <tr>
+                    <td>06:00 PM</td>
+                    <td>Zumba</td>
+                    <td>Pilates</td>
+                    <td>Zumba</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="container" id="trainers">
+        <center><h2>Meet Our Trainers</h2></center>
+        <div class="card-container">
+            <div class="card">
+                <img src="img/t1.png" alt="Trainer 1">
+                <h3>Alex Johnson</h3>
+                <p>Specialty: Weightlifting</p>
+            </div>
+            <div class="card">
+                <img src="img/Gemini_Generated_Image_mdx5hxmdx5hxmdx5.png" alt="Trainer 2">
+                <h3>Sarah Lee</h3>
+                <p>Specialty: Yoga & Pilates</p>
+            </div>
+            <div class="card">
+                <img src="img/Gemini_Generated_Image_ua7vh4ua7vh4ua7v (1).png" alt="Trainer 3">
+                <h3>Mike Tyson</h3>
+                <p>Specialty: Boxing & Cardio</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="membership">
+        <center><h2>Membership Plans</h2></center>
+        <div class="card-container">
+            <div class="card">
+                <h3>Basic</h3>
+                <h1>$20<small>/mo</small></h1>
+                <p>Gym Access</p>
+                <p>Locker Room</p>
+            </div>
+            <div class="card" style="border: 2px solid #ff5722;">
+                <h3>Pro</h3>
+                <h1>$40<small>/mo</small></h1>
+                <p>Gym + Classes</p>
+                <p>Free Trainer Consultation</p>
+            </div>
+            <div class="card">
+                <h3>Elite</h3>
+                <h1>$60<small>/mo</small></h1>
+                <p>All Access</p>
+                <p>Personal Training</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="blog">
+        <center><h2>Fitness Tips Blog</h2></center>
+        <div class="blog-post">
+            <h3>5 Tips for Staying Hydrated</h3>
+            <p>Drinking water is crucial for muscle recovery. Ensure you drink at least 3 liters a day...</p>
+        </div>
+        <div class="blog-post">
+            <h3>Why Rest Days Are Important</h3>
+            <p>Your muscles grow when you rest, not when you work out. Don't skip your rest days!</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 PowerFit Gym. All rights reserved.</p>
+        <p>Contact us: info@powerfit.com</p>
+    </footer>
+
+</body>
+</html>
